@@ -10,7 +10,7 @@
 | :--- | :--- | :--- | :--- |
 | `RiotGames-Download.list` | `RULE-SET` | **推薦預設**：以 `dyn.riotcdn.net` 與新一代簽章分發 `scd.riotcdn.net` 後綴完整涵蓋所有現有與未來新增的拳頭更新下載子網域，另含 Akamai / Level3 補丁節點與啟動器靜態資源 CDN | `https://raw.githubusercontent.com/kofttlcc/RiotGames-Download-Rule/main/RiotGames-Download.list` |
 | `RiotGames-Download-DomainSet.list` | `DOMAIN-SET` | **高效能版**：與標準版規則完全等價，使用 Surge 原生純網域集格式（查詢更快、記憶體更低） | `https://raw.githubusercontent.com/kofttlcc/RiotGames-Download-Rule/main/RiotGames-Download-DomainSet.list` |
-| `RiotGames-Download-Strict.list` | `RULE-SET` | **精確列舉版**：僅逐條精確匹配 `SagerNet/sing-geosite` 全部 18 條拳頭下載網域及 4 條補丁 CDN，不含萬用後綴與啟動器靜態資源 | `https://raw.githubusercontent.com/kofttlcc/RiotGames-Download-Rule/main/RiotGames-Download-Strict.list` |
+| `RiotGames-Download-Strict.list` | `RULE-SET` | **精確列舉版**：逐條精確匹配 `SagerNet/sing-geosite` 全部 18 條拳頭下載網域、實測補充的雲頂之弈／PBE／簽章分發子網域（12 條）及 4 條補丁 CDN，不含萬用後綴與啟動器靜態資源 | `https://raw.githubusercontent.com/kofttlcc/RiotGames-Download-Rule/main/RiotGames-Download-Strict.list` |
 
 ## Surge 設定範例
 

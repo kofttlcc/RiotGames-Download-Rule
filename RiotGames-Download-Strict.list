@@ -1,6 +1,6 @@
 # NAME: RiotGames-Download-Strict
 # FORMAT: Surge RULE-SET (Exact-Match Only)
-# DESCRIPTION: Exact-match Riot Games patch & installer CDN domains synced from SagerNet/sing-geosite (18 entries) + uklans/cache-domains patcher CDN (4 entries).
+# DESCRIPTION: Exact-match Riot Games patch & installer CDN domains synced from SagerNet/sing-geosite (18 entries) + live Riot Client subdomains (12 entries) + uklans/cache-domains patcher CDN (4 entries).
 # NOTE: No wildcard suffixes and no launcher static media CDNs. Place ABOVE general Riot / Game rules.
 
 # SagerNet/sing-geosite (geosite-category-game-platforms-download) - Riot Games (18 entries)
@@ -22,6 +22,20 @@ DOMAIN,valorant.dyn.riotcdn.net
 DOMAIN,valorant.secure.dyn.riotcdn.net
 DOMAIN,wildrift.dyn.riotcdn.net
 DOMAIN,wildrift.secure.dyn.riotcdn.net
+
+# Additional live Riot Client / TFT / PBE / SCD patch CDN subdomains (12 entries)
+DOMAIN,bacon.dyn.riotcdn.net
+DOMAIN,ks-foundation.scd.riotcdn.net
+DOMAIN,lion.dyn.riotcdn.net
+DOMAIN,lion.scd.riotcdn.net
+DOMAIN,lol.scd.riotcdn.net
+DOMAIN,pbe.dyn.riotcdn.net
+DOMAIN,pbe.secure.dyn.riotcdn.net
+DOMAIN,riot-client.scd.riotcdn.net
+DOMAIN,teamfighttactics.dyn.riotcdn.net
+DOMAIN,teamfighttactics.secure.dyn.riotcdn.net
+DOMAIN,valorant.scd.riotcdn.net
+DOMAIN,vanguard.secure.dyn.riotcdn.net
 
 # uklans/cache-domains - Riot Patcher Akamai & Legacy Level3 CDN (4 entries)
 DOMAIN,l3cdn.riotgames.com
