@@ -1,0 +1,21 @@
+# NAME: RiotGames-Download
+# FORMAT: Surge RULE-SET
+# DESCRIPTION: Riot Games (League of Legends / Riot Client / VALORANT / Wild Rift / LoR / PBE) game update, installer, patcher, and static asset CDN rules for Surge.
+# NOTE: Place this rule ABOVE general Riot / Game rules and point it to DIRECT or a high-bandwidth non-dedicated proxy.
+# EXCLUDES: Authentication, login, client config, manifest control API (sieve.services.riotcdn.net), matchmaking, chat, and in-game servers.
+
+# Riot Dynamic & Signed Content Delivery Patch CDN (covers all 18 Riot entries in SagerNet/sing-geosite, PBE, 2XKO, and future subdomains)
+DOMAIN-SUFFIX,dyn.riotcdn.net
+DOMAIN-SUFFIX,scd.riotcdn.net
+
+# Riot Patcher Akamai & Legacy RADS/Level3 CDN (uklans/cache-domains; l3cdn entries kept for legacy compatibility)
+DOMAIN,riotgamespatcher-a.akamaihd.net
+DOMAIN,riotgamespatcher-a.akamaihd.net.edgesuite.net
+DOMAIN,l3cdn.riotgames.com
+DOMAIN,worldwide.l3cdn.riotgames.com
+
+# Riot Launcher & League Static Media Assets CDN
+DOMAIN,lolstatic-a.akamaihd.net
+DOMAIN,cmsassets.rgpub.io
+DOMAIN,cdn.rgpub.io
+DOMAIN,ddragon.leagueoflegends.com

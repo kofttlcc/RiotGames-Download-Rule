@@ -1,0 +1,20 @@
+# NAME: RiotGames-Download-DomainSet
+# FORMAT: Surge DOMAIN-SET
+# DESCRIPTION: Surge native DOMAIN-SET equivalent of RiotGames-Download.list (faster lookup, lower memory).
+# NOTE: Leading dot (.) in Surge DOMAIN-SET matches the domain and all subdomains. Place ABOVE general Riot / Game rules.
+
+# Riot Dynamic & Signed Content Delivery Patch CDN
+.dyn.riotcdn.net
+.scd.riotcdn.net
+
+# Riot Patcher Akamai & Legacy RADS/Level3 CDN (l3cdn entries kept for legacy compatibility)
+riotgamespatcher-a.akamaihd.net
+riotgamespatcher-a.akamaihd.net.edgesuite.net
+l3cdn.riotgames.com
+worldwide.l3cdn.riotgames.com
+
+# Riot Launcher & League Static Media Assets CDN
+lolstatic-a.akamaihd.net
+cmsassets.rgpub.io
+cdn.rgpub.io
+ddragon.leagueoflegends.com
